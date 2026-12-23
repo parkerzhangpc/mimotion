@@ -1,9 +1,10 @@
 name: Random Cron
 on:
-  workflow_run:
-    workflows: ["刷步数"]
-    types:
-      - completed
+  # 已暂停自动触发（原：在「刷步数」工作流完成后自动运行）
+  # workflow_run:
+  #   workflows: ["刷步数"]
+  #   types:
+  #     - completed
   workflow_dispatch:
 
 jobs:
