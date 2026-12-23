@@ -1,8 +1,10 @@
 name: 刷步数
 
 on:
-  schedule:
-    - cron: '43 0,2,4,8,14 * * *'
+  # 定时任务已暂停（原：每天 6 次，cron: '43 0,2,4,8,14 * * *'）
+  # 需要恢复时取消下面两行注释即可
+  # schedule:
+  #   - cron: '43 0,2,4,8,14 * * *'
   workflow_dispatch:
 
 jobs:
